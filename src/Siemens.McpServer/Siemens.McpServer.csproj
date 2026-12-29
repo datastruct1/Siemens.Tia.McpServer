@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <LangVersion>7.3</LangVersion>
+    <RootNamespace>Siemens.McpServer</RootNamespace>
+    <AssemblyName>Siemens.McpServer</AssemblyName>
+    <Version>1.1.0</Version>
+    <AssemblyVersion>1.1.0.0</AssemblyVersion>
+    <FileVersion>1.1.0.0</FileVersion>
+    <Product>Siemens TIA Portal MCP Server</Product>
+    <Authors>xukun (datastruct1)</Authors>
+    <Description>Standalone 64-bit stdio Model Context Protocol (MCP) Server for Siemens TIA Portal Openness (V20-V16), supporting SIMATIC SD (.s7dcl), SCL source generation, SimaticML XML, and PLC compilation.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+    <Reference Include="Microsoft.CSharp" />
+  </ItemGroup>
+</Project>
